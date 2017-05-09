@@ -8,24 +8,30 @@ Each player will start at a random city, will be given a random destination to r
 
 LIST OF COMMANDS:
 
-•	N (North)
+•	N (North) 
+Player pays and moves to the city to their north 
 
-•	Player pays and moves to the city to their north E (East)
+•	E (East)
+Player pays and moves to the city to their east 
 
-•	Player pays and moves to the city to their east S (South)
+•	S (South)
+Player pays and moves to the city to their south W (West)
 
-•	Player pays and moves to the city to their south W (West)
+•	Player pays and moves to the city to their west 
 
-•	Player pays and moves to the city to their west M (Map)
+•	M (Map)
+Opens a map and showing all locations 
 
-•	Opens a map and showing all locations L (Look)
+•	L (Look)
+Lists the cities around the player’s current location and how much it costs to travel to each city 
 
-•	Lists the cities around the player’s current location and how much it costs to travel to each city P (Package, Pickup)
+•	P (Package, Pickup)Player picks up the package in the city they are located in if they aren’t already carrying a package 
 
-•	Player picks up the package in the city they are located in if they aren’t already carrying a package D (Deliver, Drop)
+•	D (Deliver, Drop)
+Player drops the package they are holding, if they are in the package’s destination city they get the package’s delivery money 
 
-•	Player drops the package they are holding, if they are in the package’s destination city they get the package’s delivery money I (Info, Information)
+•	I (Info, Information)
+Prints out the player’s information, their current location, how much money they have, their destination and if they’re carrying a package its information 
 
-•	Prints out the player’s information, their current location, how much money they have, their destination and if they’re carrying a package its information X (Exit)
-
-•	Exit the game
+•	X (Exit)
+Exit the game
